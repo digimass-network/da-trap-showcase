@@ -18,6 +18,12 @@ A trading-strategy game co-created by DigiMass AI and DutchieMobileGaming. Playe
 
 The original public repository and its GitHub Pages site are available. The showcase covers the browser edition.
 
+## Product view
+
+![Opening market in the public browser edition](assets/opening-market.webp)
+
+Opening market in the public browser edition.
+
 ## Roadmap
 
 The browser edition is the public reference point for future versions.
